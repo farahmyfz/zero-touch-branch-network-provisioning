@@ -1,10 +1,10 @@
-# 🌐 Zero-Touch Branch Network Provisioning
+# Zero-Touch Branch Network Provisioning
 
 An automated remote network management system (*Zero-Touch Provisioning*) built upon modern **NetDevOps** architecture using **Infrastructure as Code (IaC)** principles. This project integrates an interactive web-based monitoring dashboard with automated CI/CD pipelines to handle centralized configuration, deployment, and performance monitoring of remote branch routers.
 
 ---
 
-## 🚀 System Workflow
+## System Workflow
 
 The system automates network provisioning seamlessly through a 4-tier coordinated pipeline:
 
@@ -15,7 +15,7 @@ The system automates network provisioning seamlessly through a 4-tier coordinate
 
 ---
 
-## 🛠️ Dashboard & Data Management
+## Dashboard & Data Management
 
 The control interface is built using **Svelte** and **Tailwind CSS** to provide a highly responsive, data-driven experience focused on:
 * **Inventory Management**: Instant validation and slot mapping of branch routers.
@@ -25,7 +25,7 @@ The control interface is built using **Svelte** and **Tailwind CSS** to provide 
 
 ---
 
-## 💻 Tech Stack & Core Tools
+## Tech Stack & Core Tools
 
 * **Ansible**: The core automation driver handling *agentless* configuration injection onto targeted devices.
 * **Svelte & Node.js**: The full-stack web environment backing the provisioning and data visualization dashboard.
@@ -35,7 +35,7 @@ The control interface is built using **Svelte** and **Tailwind CSS** to provide 
 
 ---
 
-## 📂 Repository Layout
+## Repository Layout
 
 ```text
 .
